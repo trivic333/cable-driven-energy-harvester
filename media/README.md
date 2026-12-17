@@ -8,7 +8,7 @@ harvester project.
 
 ## Fusion 360 Assembly Demonstration
 
-[Watch the CAD Assembly Timelapse on YouTube](https://youtu.be/sLw4KS0JmAw)
+[Watch the CAD Assembly + Experimental Results Timelapse on YouTube](https://youtu.be/sLw4KS0JmAw)
 
 This video demonstrates the complete mechanical transmission
 and electromagnetic generator assembly, progressively revealing
