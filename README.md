@@ -6,6 +6,14 @@ An experimental electromechanical energy harvester that converts a manual cable 
 
 The project began as a leg-driven wearable energy harvester. The completed system is a **bench-supported, manually cable-driven proof of concept**; automatic cable retraction and a fully wearable enclosure remain future work.
 
+
+## CAD Assembly Demonstration
+
+[![Fusion 360 Assembly Timelapse](https://img.youtube.com/vi/sLw4KS0JmAw/hqdefault.jpg)](https://youtu.be/sLw4KS0JmAw)
+
+*Click the image to watch the complete CAD assembly timelapse.*
+
+
 ## Project Highlights
 
 | Feature | Implementation / Measured Result |
